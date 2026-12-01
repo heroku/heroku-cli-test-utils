@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.2](https://github.com/heroku/heroku-cli-test-utils/compare/test-utils-v2.1.1...test-utils-v2.1.2) (2026-12-01)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#138](https://github.com/heroku/heroku-cli-test-utils/issues/138)) ([1087ab5](https://github.com/heroku/heroku-cli-test-utils/commit/1087ab59685e372f324af64736915896118d0a06))
+
 ## [2.1.1](https://github.com/heroku/heroku-cli-test-utils/compare/test-utils-v2.1.0...test-utils-v2.1.1) (2026-11-09)
 
 

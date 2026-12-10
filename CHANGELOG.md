@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.2](https://github.com/heroku/heroku-cli-test-utils/compare/test-utils-v2.1.1...test-utils-v2.1.2) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#138](https://github.com/heroku/heroku-cli-test-utils/issues/138)) ([1087ab5](https://github.com/heroku/heroku-cli-test-utils/commit/1087ab59685e372f324af64736915896118d0a06))
+* bump fast-xml-parser from 5.12.0 to 5.12.1 ([#140](https://github.com/heroku/heroku-cli-test-utils/issues/140)) ([ca693f7](https://github.com/heroku/heroku-cli-test-utils/commit/ca693f743eeb7ecb1cb0865c326ad885fa5d58be))
+* override minimatch and glob to patched majors (security) ([#141](https://github.com/heroku/heroku-cli-test-utils/issues/141)) ([89be508](https://github.com/heroku/heroku-cli-test-utils/commit/89be5081f98fa2568f19c7fb005c63362d14068e))
+
 ## [2.1.1](https://github.com/heroku/heroku-cli-test-utils/compare/test-utils-v2.1.0...test-utils-v2.1.1) (2026-11-09)
 
 

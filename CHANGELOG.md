@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.3](https://github.com/heroku/heroku-cli-test-utils/compare/test-utils-v2.1.2...test-utils-v2.1.3) (2026-12-22)
+
+
+### Dependencies
+
+* bump semver from 7.8.5 to 7.8.6 ([#147](https://github.com/heroku/heroku-cli-test-utils/issues/147)) ([ba94fa3](https://github.com/heroku/heroku-cli-test-utils/commit/ba94fa32daeaae25be51ca042b3622b075571ab3))
+
 ## [2.1.2](https://github.com/heroku/heroku-cli-test-utils/compare/test-utils-v2.1.1...test-utils-v2.1.2) (2026-12-10)
 
 
